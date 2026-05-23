@@ -177,26 +177,28 @@ export default function Home() {
         <div className="section-wrap">
           <div className="section-label">Selected work</div>
 
-          <div className="case-study">
+          {/* Case 1 — named client, most credible */}
+          <div className="case-study case-study--named">
             <div className="case-meta">
-              <div className="case-index">01</div>
-              <div className="case-client-type">Scispot, B2B SaaS, life sciences</div>
-              <div className="case-client-context">25-person company. Sales team of 3. No dedicated RevOps. Growing inbound volume with no system to handle it.</div>
-              <h3 className="case-title">Demo pipeline automation for an inbound-led sales motion</h3>
+              <div className="case-header-row">
+                <div className="case-index">01</div>
+                <div className="case-client-type">Scispot, B2B SaaS, life sciences</div>
+              </div>
               <div className="case-outcome">
                 <strong>Outcome</strong>
                 Inbound lead-to-first-contact time dropped from an average of 26 hours to under 4 minutes. No-show recovery rate improved by 40%. Zero additional headcount.
               </div>
+              <h3 className="case-title">Demo pipeline automation for an inbound-led sales motion</h3>
+              <div className="case-client-context">25-person company. Sales team of 3. No dedicated RevOps. Growing inbound volume with no system to handle it.</div>
               <div className="case-duration">Engagement length: 3 weeks</div>
+              <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="case-book-link">
+                Similar problem? Book a call
+              </a>
             </div>
             <div className="case-body">
               <div className="case-block">
                 <div className="case-block-label">The situation</div>
                 <p>The team was processing every inbound demo request manually. A form submission would land in a shared Gmail inbox, someone would copy the details into HubSpot when they had time, and follow-up after no-shows depended entirely on whether a rep remembered. At 20 to 30 inbound requests per week, leads were going cold before anyone reached them.</p>
-              </div>
-              <div className="case-block">
-                <div className="case-block-label">What they had tried</div>
-                <p>Zapier automations that partially worked, a shared Notion doc for tracking, and a standing meeting to triage leads. None of it held up as volume grew. The problem was not a lack of effort. It was a lack of system.</p>
               </div>
               <div className="case-block">
                 <div className="case-block-label">What was broken</div>
@@ -230,26 +232,29 @@ export default function Home() {
             </div>
           </div>
 
+          {/* Case 2 — anonymised */}
           <div className="case-study">
             <div className="case-meta">
-              <div className="case-index">02</div>
-              <div className="case-client-type">Enterprise operations group, financial services</div>
-              <div className="case-client-context">Multi-team function. Cross-functional dependencies. High stakeholder coordination overhead and no standard intake process. Client name withheld. References available on the first call.</div>
-              <h3 className="case-title">Cross-functional intake and escalation system for an ops team at scale</h3>
+              <div className="case-header-row">
+                <div className="case-index">02</div>
+                <div className="case-client-type">Enterprise operations group, financial services</div>
+              </div>
               <div className="case-outcome">
                 <strong>Outcome</strong>
                 Request-to-assignment time reduced from 2 to 3 days to under half a day. Leadership eliminated two standing status meetings per week. Escalations handled within defined SLAs for the first time.
               </div>
+              <h3 className="case-title">Cross-functional intake and escalation system for an ops team at scale</h3>
+              <div className="case-client-context">Multi-team function. Cross-functional dependencies. High stakeholder coordination overhead and no standard intake process.</div>
               <div className="case-duration">Engagement length: 4 weeks</div>
+              <p className="case-anon-note">Client name withheld. References available on the first call.</p>
+              <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="case-book-link">
+                Similar problem? Book a call
+              </a>
             </div>
             <div className="case-body">
               <div className="case-block">
                 <div className="case-block-label">The situation</div>
                 <p>A multi-team operations group was receiving requests through email, Slack, and ad hoc conversations. There was no structured intake, no standard escalation path, and no single view of what was in progress versus blocked. Leadership ran two 45-minute status meetings per week just to get visibility. Escalations were decided based on who was most vocal, not most urgent.</p>
-              </div>
-              <div className="case-block">
-                <div className="case-block-label">What they had tried</div>
-                <p>A shared Jira board that nobody kept current, a tracking spreadsheet that was always outdated, and a Slack channel for requests that turned into a 400-message thread nobody could parse. The tools were there. The system was not.</p>
               </div>
               <div className="case-block">
                 <div className="case-block-label">What was broken</div>
@@ -283,26 +288,29 @@ export default function Home() {
             </div>
           </div>
 
+          {/* Case 3 — anonymised */}
           <div className="case-study">
             <div className="case-meta">
-              <div className="case-index">03</div>
-              <div className="case-client-type">SaaS startup, seed stage</div>
-              <div className="case-client-context">Small support team of 2 handling growing inbound ticket volume. No dedicated support ops. Response times slipping as product grew. Client name withheld. References available on the first call.</div>
-              <h3 className="case-title">AI-assisted support triage and first-response drafting system</h3>
+              <div className="case-header-row">
+                <div className="case-index">03</div>
+                <div className="case-client-type">SaaS startup, seed stage</div>
+              </div>
               <div className="case-outcome">
                 <strong>Outcome</strong>
                 Median first-response time dropped from 6 hours to under an hour. Triage and routing eliminated as a manual task. Common issue categories now fully handled without human touchpoints.
               </div>
+              <h3 className="case-title">AI-assisted support triage and first-response drafting system</h3>
+              <div className="case-client-context">Small support team of 2 handling growing inbound ticket volume. No dedicated support ops. Response times slipping as product grew.</div>
               <div className="case-duration">Engagement length: 2 weeks</div>
+              <p className="case-anon-note">Client name withheld. References available on the first call.</p>
+              <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="case-book-link">
+                Similar problem? Book a call
+              </a>
             </div>
             <div className="case-body">
               <div className="case-block">
                 <div className="case-block-label">The situation</div>
                 <p>Two support reps were manually reading every inbound ticket, deciding how to categorize it, figuring out who should handle it, and writing a first response from scratch. With 60 to 80 tickets per week and two people, the math did not work. Response times were drifting, quality was inconsistent, and the team had no headroom to handle growth.</p>
-              </div>
-              <div className="case-block">
-                <div className="case-block-label">What they had tried</div>
-                <p>Canned response templates saved in Intercom and a shared Google Doc of FAQ answers. It helped for the most common issues but still required a human to read, identify, select, and send. Every ticket still touched a person before anything happened.</p>
               </div>
               <div className="case-block">
                 <div className="case-block-label">What was broken</div>
@@ -336,6 +344,16 @@ export default function Home() {
             </div>
           </div>
 
+        </div>
+      </div>
+
+      {/* MID-PAGE CTA — appears immediately after case studies */}
+      <div id="mid-cta">
+        <div className="mid-cta-wrap">
+          <p className="mid-cta-line">Those outcomes took 2 to 4 weeks. Tell me what yours would be.</p>
+          <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="btn-primary">
+            Book a free 30-min call
+          </a>
         </div>
       </div>
 
@@ -405,43 +423,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* FAQ */}
-      <div id="faq">
-        <div className="section-wrap">
-          <div className="section-label">Common questions</div>
-          <div className="faq-grid">
-            <h2 className="faq-heading">Things people ask before reaching out.</h2>
-            <div className="faq-list">
-              <div className="faq-item">
-                <div className="faq-q">How is this different from hiring a Zapier freelancer or a general VA?</div>
-                <p className="faq-a">A Zapier freelancer connects two tools. That is one layer of the problem. What I build starts with understanding the operational bottleneck, designing the system around it, and then implementing across the full workflow: data routing, AI integration, escalation logic, documentation, and testing. The output is a system that keeps running, not a setup you have to maintain yourself.</p>
-              </div>
-              <div className="faq-item">
-                <div className="faq-q">We are a small team. Are we too early for this?</div>
-                <p className="faq-a">The best time to build the system is before a manual process costs you a customer or a hire. Most of the companies I work with are between 5 and 50 people: past the everyone-just-figures-it-out stage but not yet large enough to have a dedicated ops team. That is exactly where this work has the most leverage.</p>
-              </div>
-              <div className="faq-item">
-                <div className="faq-q">What does &quot;30 days of support&quot; actually mean?</div>
-                <p className="faq-a">It means that if anything breaks or needs adjustment in the first month after handoff, I fix it. No new scope, no new invoice. The system needs to actually work in production, not just in testing, and I stand behind that.</p>
-              </div>
-              <div className="faq-item">
-                <div className="faq-q">How long does a typical project take?</div>
-                <p className="faq-a">Most projects complete in 2 to 4 weeks depending on scope and how quickly we can align on requirements. The operational audit happens in week one. Design and build in weeks two and three. Testing and handoff in week four. For smaller scopes, it is faster.</p>
-              </div>
-              <div className="faq-item">
-                <div className="faq-q">Do I need to know anything technical to work with you?</div>
-                <p className="faq-a">No. You need to know your operations: where things are breaking and what a better outcome looks like. I handle the system design and implementation. You stay in the decisions that require your business context, and I handle the rest.</p>
-              </div>
-              <div className="faq-item">
-                <div className="faq-q">What if I am not sure whether my problem is solvable this way?</div>
-                <p className="faq-a">That is exactly what the first call is for. You describe the situation. I will tell you clearly whether an automated system would help, what it would take, and whether it is worth doing. If it is not the right fit, I will say so. The 30-minute call and the operational audit in week one are the same conversation.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* PROCESS */}
+      {/* PROCESS — moved before FAQ */}
       <div id="process">
         <div className="section-wrap">
           <div className="section-label">How it works</div>
@@ -481,23 +463,61 @@ export default function Home() {
         </div>
       </div>
 
+      {/* FAQ — moved after Process */}
+      <div id="faq">
+        <div className="section-wrap">
+          <div className="section-label">Common questions</div>
+          <div className="faq-grid">
+            <h2 className="faq-heading">Things people ask before reaching out.</h2>
+            <div className="faq-list">
+              <div className="faq-item">
+                <div className="faq-q">How is this different from hiring a Zapier freelancer or a general VA?</div>
+                <p className="faq-a">A Zapier freelancer connects two tools. That is one layer of the problem. What I build starts with understanding the operational bottleneck, designing the system around it, and then implementing across the full workflow: data routing, AI integration, escalation logic, documentation, and testing. The output is a system that keeps running, not a setup you have to maintain yourself.</p>
+              </div>
+              <div className="faq-item">
+                <div className="faq-q">We are a small team. Are we too early for this?</div>
+                <p className="faq-a">The best time to build the system is before a manual process costs you a customer or a hire. Most of the companies I work with are between 5 and 50 people: past the everyone-just-figures-it-out stage but not yet large enough to have a dedicated ops team. That is exactly where this work has the most leverage.</p>
+              </div>
+              <div className="faq-item">
+                <div className="faq-q">What does &quot;30 days of support&quot; actually mean?</div>
+                <p className="faq-a">It means that if anything breaks or needs adjustment in the first month after handoff, I fix it. No new scope, no new invoice. The system needs to actually work in production, not just in testing, and I stand behind that.</p>
+              </div>
+              <div className="faq-item">
+                <div className="faq-q">How long does a typical project take?</div>
+                <p className="faq-a">Most projects complete in 2 to 4 weeks depending on scope and how quickly we can align on requirements. The operational audit happens in week one. Design and build in weeks two and three. Testing and handoff in week four. For smaller scopes, it is faster.</p>
+              </div>
+              <div className="faq-item">
+                <div className="faq-q">Do I need to know anything technical to work with you?</div>
+                <p className="faq-a">No. You need to know your operations: where things are breaking and what a better outcome looks like. I handle the system design and implementation. You stay in the decisions that require your business context, and I handle the rest.</p>
+              </div>
+              <div className="faq-item">
+                <div className="faq-q">What if I am not sure whether my problem is solvable this way?</div>
+                <p className="faq-a">That is exactly what the first call is for. You describe the situation. I will tell you clearly whether an automated system would help, what it would take, and whether it is worth doing. If it is not the right fit, I will say so. The 30-minute call and the operational audit in week one are the same conversation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* CTA */}
       <section id="contact">
-        <p className="cta-label">Work with me</p>
-        <h2 className="cta-heading">
-          Tell me what is<br /><em>breaking.</em><br />I will tell you if<br />I can fix it.
-        </h2>
-        <p className="cta-sub">The first call is 30 minutes. You describe the operational situation. I tell you clearly whether a system can solve it and what that would look like. No pitch, no deck, no pressure.</p>
-        <p className="cta-note">Free to book. Honest if it is not the right fit.</p>
-        <div className="cta-buttons">
-          <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="btn-primary">
-            Book a free 30-min call
-          </a>
-          <a href="mailto:tapasyashah03@gmail.com" className="btn-secondary">
-            Send an email instead
-          </a>
+        <div className="cta-inner">
+          <p className="cta-label">Work with me</p>
+          <h2 className="cta-heading">
+            Tell me what is<br /><em>breaking.</em><br />I will tell you if<br />I can fix it.
+          </h2>
+          <p className="cta-sub">The first call is 30 minutes. You describe the operational situation. I tell you clearly whether a system can solve it and what that would look like. You leave knowing whether it is worth pursuing.</p>
+          <p className="cta-note">Free to book. Honest if it is not the right fit.</p>
+          <div className="cta-buttons">
+            <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="btn-primary btn-primary--light">
+              Book a free 30-min call
+            </a>
+            <a href="mailto:tapasyashah03@gmail.com" className="btn-secondary btn-secondary--light">
+              Send an email instead
+            </a>
+          </div>
+          <p className="cta-social-proof">Background: Scispot, American Express, Hoffmann-La Roche, University of Waterloo</p>
         </div>
-        <p className="cta-social-proof">Background: Scispot, American Express, Hoffmann-La Roche, University of Waterloo</p>
       </section>
 
       {/* FOOTER */}

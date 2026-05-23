@@ -6,6 +6,7 @@
   --ink-30: rgba(15,15,14,0.3);
   --ink-20: rgba(15,15,14,0.12);
   --warm-white: #faf9f6;
+  --warm-stone: #eceae5;   /* secondary bg — alternating sections */
   --rule: rgba(15,15,14,0.1);
   --serif: 'DM Serif Display', Georgia, serif;
   --sans: 'DM Sans', system-ui, sans-serif;
@@ -113,6 +114,7 @@ nav {
   gap: 5rem;
   align-items: center;
   border-bottom: 0.5px solid var(--rule);
+  background: var(--warm-white);
 }
 
 .hero-label {
@@ -192,12 +194,12 @@ nav {
   padding-left: 1rem;
 }
 
-/* TRUST BAR */
+/* TRUST BAR — warm-stone */
 #trust {
+  background: var(--warm-stone);
   border-bottom: 0.5px solid var(--rule);
   padding: 2.25rem 3rem;
-  max-width: 1100px;
-  margin: 0 auto;
+  max-width: 100%;
 }
 
 .trust-inner {
@@ -205,6 +207,8 @@ nav {
   align-items: center;
   gap: 2.5rem;
   flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .trust-label {
@@ -238,8 +242,11 @@ nav {
   white-space: nowrap;
 }
 
-/* PAIN */
-#pain { border-bottom: 0.5px solid var(--rule); }
+/* PAIN — warm-white */
+#pain {
+  background: var(--warm-white);
+  border-bottom: 0.5px solid var(--rule);
+}
 
 .pain-grid {
   display: grid;
@@ -279,8 +286,11 @@ nav {
   line-height: 1.65;
 }
 
-/* SERVICES */
-#services { border-bottom: 0.5px solid var(--rule); }
+/* SERVICES — warm-stone */
+#services {
+  background: var(--warm-stone);
+  border-bottom: 0.5px solid var(--rule);
+}
 
 .services-intro {
   display: grid;
@@ -313,7 +323,7 @@ nav {
 }
 
 .service-card {
-  background: var(--warm-white);
+  background: var(--warm-stone);
   padding: 2.5rem;
 }
 
@@ -381,8 +391,11 @@ nav {
   line-height: 1.65;
 }
 
-/* CASE STUDIES */
-#work { border-bottom: 0.5px solid var(--rule); }
+/* CASE STUDIES — warm-white */
+#work {
+  background: var(--warm-white);
+  border-bottom: 0.5px solid var(--rule);
+}
 
 .case-study {
   display: grid;
@@ -395,9 +408,24 @@ nav {
 
 .case-study:last-child { border-bottom: none; }
 
+/* Named case (Case 1 — Scispot) gets a left accent */
+.case-study--named {
+  border-left: 3px solid var(--ink);
+  padding-left: 2rem;
+  margin-left: -2rem;
+}
+
 .case-meta {
   position: sticky;
   top: 7rem;
+}
+
+/* Outcome + index/label row layout */
+.case-header-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .case-index {
@@ -405,7 +433,7 @@ nav {
   font-size: 3.5rem;
   color: var(--ink-20);
   line-height: 1;
-  margin-bottom: 0.75rem;
+  flex-shrink: 0;
 }
 
 .case-client-type {
@@ -414,24 +442,9 @@ nav {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-60);
-  margin-bottom: 0.3rem;
 }
 
-.case-client-context {
-  font-size: 0.82rem;
-  color: var(--ink-60);
-  margin-bottom: 1.25rem;
-  line-height: 1.5;
-}
-
-.case-title {
-  font-family: var(--serif);
-  font-size: 1.5rem;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  margin-bottom: 1.5rem;
-}
-
+/* Outcome box — now at the TOP of case meta */
 .case-outcome {
   background: var(--ink);
   color: var(--warm-white);
@@ -439,7 +452,7 @@ nav {
   font-size: 0.84rem;
   line-height: 1.6;
   border-radius: 2px;
-  margin-bottom: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .case-outcome strong {
@@ -452,11 +465,50 @@ nav {
   opacity: 0.5;
 }
 
+.case-client-context {
+  font-size: 0.82rem;
+  color: var(--ink-60);
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.case-title {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
 .case-duration {
   font-size: 0.76rem;
   color: var(--ink-60);
   letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
 }
+
+.case-anon-note {
+  font-size: 0.76rem;
+  font-style: italic;
+  color: var(--ink-30);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.case-book-link {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 1px;
+  transition: opacity 0.2s;
+}
+
+.case-book-link:hover { opacity: 0.5; }
 
 .case-body { padding-top: 0.5rem; }
 .case-block { margin-bottom: 1.75rem; }
@@ -501,8 +553,36 @@ nav {
   font-weight: 400;
 }
 
-/* ABOUT */
-#about { border-bottom: 0.5px solid var(--rule); }
+/* MID-PAGE CTA — warm-stone, between Work and About */
+#mid-cta {
+  background: var(--warm-stone);
+  border-bottom: 0.5px solid var(--rule);
+}
+
+.mid-cta-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3.5rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.mid-cta-line {
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  max-width: 560px;
+}
+
+/* ABOUT — warm-white */
+#about {
+  background: var(--warm-white);
+  border-bottom: 0.5px solid var(--rule);
+}
 
 .about-grid {
   display: grid;
@@ -582,49 +662,11 @@ nav {
   white-space: nowrap;
 }
 
-/* FAQ */
-#faq { border-bottom: 0.5px solid var(--rule); }
-
-.faq-grid {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 5rem;
-  align-items: start;
+/* PROCESS — warm-stone (now before FAQ) */
+#process {
+  background: var(--warm-stone);
+  border-bottom: 0.5px solid var(--rule);
 }
-
-.faq-heading {
-  font-family: var(--serif);
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  position: sticky;
-  top: 7rem;
-}
-
-.faq-list { display: flex; flex-direction: column; }
-
-.faq-item {
-  border-top: 0.5px solid var(--rule);
-  padding: 1.5rem 0;
-}
-
-.faq-item:last-child { border-bottom: 0.5px solid var(--rule); }
-
-.faq-q {
-  font-weight: 500;
-  font-size: 0.95rem;
-  margin-bottom: 0.75rem;
-  letter-spacing: -0.01em;
-}
-
-.faq-a {
-  font-size: 0.88rem;
-  color: var(--ink-60);
-  line-height: 1.72;
-}
-
-/* PROCESS */
-#process { border-bottom: 0.5px solid var(--rule); }
 
 .process-row {
   display: grid;
@@ -671,10 +713,59 @@ nav {
   line-height: 1.7;
 }
 
-/* CTA */
+/* FAQ — warm-white (now after Process) */
+#faq {
+  background: var(--warm-white);
+  border-bottom: 0.5px solid var(--rule);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.faq-heading {
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  position: sticky;
+  top: 7rem;
+}
+
+.faq-list { display: flex; flex-direction: column; }
+
+.faq-item {
+  border-top: 0.5px solid var(--rule);
+  padding: 1.5rem 0;
+}
+
+.faq-item:last-child { border-bottom: 0.5px solid var(--rule); }
+
+.faq-q {
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.faq-a {
+  font-size: 0.88rem;
+  color: var(--ink-60);
+  line-height: 1.72;
+}
+
+/* CTA — dark ink background */
 #contact {
+  background: var(--ink);
   text-align: center;
   padding: 8rem 3rem;
+  max-width: 100%;
+}
+
+.cta-inner {
   max-width: 700px;
   margin: 0 auto;
 }
@@ -684,7 +775,7 @@ nav {
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ink-60);
+  color: rgba(250,249,246,0.45);
   margin-bottom: 2rem;
 }
 
@@ -694,20 +785,27 @@ nav {
   line-height: 1.05;
   letter-spacing: -0.02em;
   margin-bottom: 1.5rem;
+  color: var(--warm-white);
 }
 
-.cta-heading em { font-style: italic; color: var(--ink-60); }
+.cta-heading em {
+  font-style: italic;
+  color: rgba(250,249,246,0.55);
+}
 
 .cta-sub {
   font-size: 0.97rem;
-  color: var(--ink-60);
+  color: rgba(250,249,246,0.6);
   line-height: 1.75;
   margin-bottom: 0.75rem;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .cta-note {
   font-size: 0.78rem;
-  color: var(--ink-30);
+  color: rgba(250,249,246,0.3);
   margin-bottom: 2.5rem;
   letter-spacing: 0.02em;
 }
@@ -722,7 +820,7 @@ nav {
 
 .cta-social-proof {
   font-size: 0.8rem;
-  color: var(--ink-30);
+  color: rgba(250,249,246,0.25);
   letter-spacing: 0.02em;
 }
 
@@ -746,6 +844,12 @@ nav {
 
 .btn-primary:hover { opacity: 0.75; }
 
+/* Light variant for dark CTA section */
+.btn-primary--light {
+  background: var(--warm-white);
+  color: var(--ink);
+}
+
 .btn-secondary {
   background: transparent;
   color: var(--ink);
@@ -764,6 +868,16 @@ nav {
 }
 
 .btn-secondary:hover { background: var(--ink-20); }
+
+/* Light variant for dark CTA section */
+.btn-secondary--light {
+  color: rgba(250,249,246,0.8);
+  border-color: rgba(250,249,246,0.25);
+}
+
+.btn-secondary--light:hover {
+  background: rgba(250,249,246,0.08);
+}
 
 /* FOOTER */
 footer {
@@ -827,7 +941,9 @@ footer {
   .services-intro { grid-template-columns: 1fr; gap: 1.5rem; }
   .services-grid { grid-template-columns: 1fr; }
   .case-study { grid-template-columns: 1fr; gap: 2rem; }
+  .case-study--named { padding-left: 1.25rem; margin-left: -1.25rem; }
   .case-meta { position: static; }
+  .mid-cta-wrap { flex-direction: column; align-items: flex-start; padding: 2.5rem 1.5rem; }
   .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .faq-grid { grid-template-columns: 1fr; gap: 2rem; }
   .faq-heading { position: static; }
