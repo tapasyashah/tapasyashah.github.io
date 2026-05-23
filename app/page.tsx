@@ -527,7 +527,6 @@ export default function Home() {
           <a href="mailto:tapasyashah03@gmail.com">tapasyashah03@gmail.com</a>
           <a href="https://linkedin.com/in/tapasyashah/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://x.com/tapasya_shah_" target="_blank" rel="noopener noreferrer">Twitter</a>
-          <a href="https://finnav.xyz" target="_blank" rel="noopener noreferrer">Finnav</a>
         </div>
       </footer>
 
